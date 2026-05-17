@@ -1,0 +1,26 @@
+{
+  "name": "strava-heatmap",
+  "version": "1.0.0",
+  "description": "Generate a heatmap based on your Strava export",
+  "homepage": "https://github.com/rubenuijtdewilligen/strava-heatmap#readme",
+  "bugs": {
+    "url": "https://github.com/rubenuijtdewilligen/strava-heatmap/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rubenuijtdewilligen/strava-heatmap.git"
+  },
+  "license": "GPL-3.0-or-later",
+  "author": "Ruben Uijtdewilligen <ruben@uijtdewilligenbv.nl>",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "canvas": "^2.11.2",
+    "csv-parse": "^5.6.0",
+    "fit-file-parser": "^1.21.0",
+    "proj4": "^2.20.8"
+  }
+}

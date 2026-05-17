@@ -1,0 +1,5 @@
+config.js
+outputs
+node_modules
+cache
+strava_export
